@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sdx_bg">#07050E</color>
+    <color name="sdx_surface">#100B1D</color>
+    <color name="sdx_panel">#17102B</color>
+    <color name="sdx_edge">#2E1B54</color>
+    <color name="sdx_purple">#9333EA</color>
+    <color name="sdx_purple_bright">#A855F7</color>
+    <color name="sdx_gold">#F59E0B</color>
+    <color name="sdx_emerald">#10B981</color>
+    <color name="sdx_text">#F5F3FF</color>
+    <color name="sdx_text_dim">#B4A9D1</color>
+    <color name="sdx_text_muted">#7C6F9F</color>
+</resources>
